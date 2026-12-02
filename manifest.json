@@ -1,6 +1,6 @@
 {
-  "version": "1.19.18",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.18/RemoteTroubleshooter-1.19.18-win64.zip",
-  "changelog": "O lote de firmware fica no aplicativo e na web, com a mesma lista e a mesma pergunta de reinício.",
-  "sha256": "bcdfd44d26d38840a87b4fcd3e01253efc4bfdb1d7f76e18251ffe11a1945081"
+  "version": "1.19.19",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.19/RemoteTroubleshooter-1.19.19-win64.zip",
+  "changelog": "A entrega e o BMC Supermicro passam a limitar a raiz ZFS, fixar a console em Java e reiniciar o controlador sem travar, e o Jarbas ganha os casos de RAID5, CPU presa e senha do configurador.",
+  "sha256": "35377833141c8839b4cb830ad768be4b4069f97a3772752ec61ac7c612eeb6f0"
 }
