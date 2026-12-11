@@ -1,6 +1,6 @@
 {
-  "version": "1.19.20",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.20/RemoteTroubleshooter-1.19.20-win64.zip",
-  "changelog": "Pitolomeu e BMC ganham suporte a Gigabyte / Giga Computing (AMI MegaRAC), aprendido no S7223",
-  "sha256": "43ab9a6937a497985575eb451fa3d50c13ada992a4ae7cfe1df7c0e1d21c96ab"
+  "version": "1.19.21",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.21/RemoteTroubleshooter-1.19.21-win64.zip",
+  "changelog": "Testes do professor OpenRouter usam httpx.Response real para o BadRequestError do openai novo",
+  "sha256": "d642dd5b6ca8f31570d3699e4d4550418b7544b2e290ee6e94cdf88f988753c9"
 }
