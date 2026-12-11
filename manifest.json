@@ -1,6 +1,6 @@
 {
-  "version": "1.19.21",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.21/RemoteTroubleshooter-1.19.21-win64.zip",
-  "changelog": "Testes do professor OpenRouter usam httpx.Response real para o BadRequestError do openai novo",
-  "sha256": "d642dd5b6ca8f31570d3699e4d4550418b7544b2e290ee6e94cdf88f988753c9"
+  "version": "1.19.22",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.22/RemoteTroubleshooter-1.19.22-win64.zip",
+  "changelog": "Remove bloqueio de duplo fator ao abrir o aplicativo, mantendo 2FA ao usar senha salva de servidor",
+  "sha256": "2917d871c1d021a35178ea566cf38f84a6d171b36de35f0905b0c01fac7e506d"
 }
