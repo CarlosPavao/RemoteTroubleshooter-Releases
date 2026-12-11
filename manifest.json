@@ -1,6 +1,6 @@
 {
-  "version": "1.19.24",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.24/RemoteTroubleshooter-1.19.24-win64.zip",
-  "changelog": "Supermicro ganha Reiniciar KVM no menu de acesso remoto (implementação que o teste de menus já espera)",
-  "sha256": "47e44433014b6b2183adfd5095a02e3a5ebe73c3aa744542eb0067673e612bbf"
+  "version": "1.19.25",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.25/RemoteTroubleshooter-1.19.25-win64.zip",
+  "changelog": "Inclui gui/brand.app_icon usado pelo main.py ao abrir o aplicativo",
+  "sha256": "a1933f5a1c21c2a862fe6512b04232de6bbe7bf46af5ab64186aa69a1fab6b59"
 }
