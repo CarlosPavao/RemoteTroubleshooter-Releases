@@ -1,6 +1,6 @@
 {
-  "version": "1.19.22",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.22/RemoteTroubleshooter-1.19.22-win64.zip",
-  "changelog": "Remove bloqueio de duplo fator ao abrir o aplicativo, mantendo 2FA ao usar senha salva de servidor",
-  "sha256": "2917d871c1d021a35178ea566cf38f84a6d171b36de35f0905b0c01fac7e506d"
+  "version": "1.19.23",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.23/RemoteTroubleshooter-1.19.23-win64.zip",
+  "changelog": "Mídia virtual reconhece CD1 em BMCs Gigabyte (AMI MegaRAC)",
+  "sha256": "6057bbeeb031b8d667cf50898b5804ba26d8edca80fbb07a34465ebfd142ecb2"
 }
