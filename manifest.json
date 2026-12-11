@@ -1,6 +1,6 @@
 {
-  "version": "1.19.23",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.23/RemoteTroubleshooter-1.19.23-win64.zip",
-  "changelog": "Mídia virtual reconhece CD1 em BMCs Gigabyte (AMI MegaRAC)",
-  "sha256": "6057bbeeb031b8d667cf50898b5804ba26d8edca80fbb07a34465ebfd142ecb2"
+  "version": "1.19.24",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.24/RemoteTroubleshooter-1.19.24-win64.zip",
+  "changelog": "Supermicro ganha Reiniciar KVM no menu de acesso remoto (implementação que o teste de menus já espera)",
+  "sha256": "47e44433014b6b2183adfd5095a02e3a5ebe73c3aa744542eb0067673e612bbf"
 }
