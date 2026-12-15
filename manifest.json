@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.0/RemoteTroubleshooter-2.0.0-win64.zip",
-  "changelog": "v2.0.0: limpeza de código morto/duplicado + SO Configurator, ESXi, KVM Supermicro, Firewall e Object Storage",
-  "sha256": "6a503bd7697df43c9fb5a9436d960372afba99b6a1fddefa42e7ae5d2fef7507"
+  "version": "2.0.1",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.1/RemoteTroubleshooter-2.0.1-win64.zip",
+  "changelog": "refactor: split all modules exceeding 350 lines with backwards-compatible re-exports",
+  "sha256": "91b955dc9bb081f130803dfca86c8948e8a6383a6d4e509c6e51146687f20811"
 }
