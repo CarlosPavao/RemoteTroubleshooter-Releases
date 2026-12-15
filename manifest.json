@@ -1,6 +1,6 @@
 {
-  "version": "2.0.2",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.2/RemoteTroubleshooter-2.0.2-win64.zip",
-  "changelog": "feat(nav): move Firewall and Object Storage to top bar before Jarbas",
-  "sha256": "bc1ceb83a3f936b90c5cc52a8b0be223f0e94712271bac26d635191bc29abff5"
+  "version": "2.0.3",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.3/RemoteTroubleshooter-2.0.3-win64.zip",
+  "changelog": "fix(s3ops): dispatch --s3ops-worker in frozen exe instead of reopening Remote window",
+  "sha256": "944d40174a319d9a5c422517ddaf970cf363122cb4772baeee018a24d21ff88f"
 }
