@@ -1,6 +1,6 @@
 {
-  "version": "2.0.3",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.3/RemoteTroubleshooter-2.0.3-win64.zip",
-  "changelog": "fix(s3ops): dispatch --s3ops-worker in frozen exe instead of reopening Remote window",
-  "sha256": "944d40174a319d9a5c422517ddaf970cf363122cb4772baeee018a24d21ff88f"
+  "version": "2.0.4",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.4/RemoteTroubleshooter-2.0.4-win64.zip",
+  "changelog": "fix(build): bundle pywebview, WebView2, pythonnet, clr_loader and pyserial in PyInstaller spec",
+  "sha256": "53ac3c0d57c6a8c4a67c5b616dbc0c87d06f122139debf13b3d99404165faee1"
 }
