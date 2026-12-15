@@ -1,6 +1,6 @@
 {
-  "version": "1.19.25",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.25/RemoteTroubleshooter-1.19.25-win64.zip",
-  "changelog": "Inclui gui/brand.app_icon usado pelo main.py ao abrir o aplicativo",
-  "sha256": "a1933f5a1c21c2a862fe6512b04232de6bbe7bf46af5ab64186aa69a1fab6b59"
+  "version": "1.19.26",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.26/RemoteTroubleshooter-1.19.26-win64.zip",
+  "changelog": "Firewall e Object Storage: funcionalidades do EVEO Satellite no Audit_IMP_TEC",
+  "sha256": "b706e54d44f8bca61c372ad4bec15c3ae80710b77d22d2668f113300e3f6d26c"
 }
