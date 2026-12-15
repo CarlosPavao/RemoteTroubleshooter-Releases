@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.1/RemoteTroubleshooter-2.0.1-win64.zip",
-  "changelog": "refactor: split all modules exceeding 350 lines with backwards-compatible re-exports",
-  "sha256": "91b955dc9bb081f130803dfca86c8948e8a6383a6d4e509c6e51146687f20811"
+  "version": "2.0.2",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.2/RemoteTroubleshooter-2.0.2-win64.zip",
+  "changelog": "feat(nav): move Firewall and Object Storage to top bar before Jarbas",
+  "sha256": "bc1ceb83a3f936b90c5cc52a8b0be223f0e94712271bac26d635191bc29abff5"
 }
