@@ -1,6 +1,6 @@
 {
-  "version": "1.19.26",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v1.19.26/RemoteTroubleshooter-1.19.26-win64.zip",
-  "changelog": "Firewall e Object Storage: funcionalidades do EVEO Satellite no Audit_IMP_TEC",
-  "sha256": "b706e54d44f8bca61c372ad4bec15c3ae80710b77d22d2668f113300e3f6d26c"
+  "version": "2.0.0",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.0/RemoteTroubleshooter-2.0.0-win64.zip",
+  "changelog": "v2.0.0: limpeza de código morto/duplicado + SO Configurator, ESXi, KVM Supermicro, Firewall e Object Storage",
+  "sha256": "6a503bd7697df43c9fb5a9436d960372afba99b6a1fddefa42e7ae5d2fef7507"
 }
