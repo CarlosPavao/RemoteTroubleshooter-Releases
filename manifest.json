@@ -1,6 +1,6 @@
 {
-  "version": "2.0.6",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.6/RemoteTroubleshooter-2.0.6-win64.zip",
-  "changelog": "feat: show MRR a ativar and MRR ativo on the team dashboard",
-  "sha256": "1f1dbe2f7491d4f30ed8299708312ff5d2794e64d2c49f7e82f08fc647531aaa"
+  "version": "2.0.8",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.8/RemoteTroubleshooter-2.0.8-win64.zip",
+  "changelog": "perf: load the Jira team report with bulk ATV reads",
+  "sha256": "44cdbc33715cf981636ad4718dd4ae681fa34ab171bc9e28650366f0dcea83b5"
 }
