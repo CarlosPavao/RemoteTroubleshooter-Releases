@@ -1,6 +1,6 @@
 {
-  "version": "2.0.5",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.5/RemoteTroubleshooter-2.0.5-win64.zip",
-  "changelog": "feat: include pending setup, DCIM, NetTools and team MRR work",
-  "sha256": "3cac3f10beb5b3537dc2f99bbacfdd148e2a3ab047a0119478a7d4938621ea2d"
+  "version": "2.0.6",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.6/RemoteTroubleshooter-2.0.6-win64.zip",
+  "changelog": "feat: show MRR a ativar and MRR ativo on the team dashboard",
+  "sha256": "1f1dbe2f7491d4f30ed8299708312ff5d2794e64d2c49f7e82f08fc647531aaa"
 }
