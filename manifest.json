@@ -1,6 +1,6 @@
 {
-  "version": "2.0.9",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.0.9/RemoteTroubleshooter-2.0.9-win64.zip",
-  "changelog": "chore(graphify): refresh knowledge graph after the faster Jira report",
-  "sha256": "c93dbb56e6ab579b26281af2675180157e54a7f8db8f7440b815c90c3177f85c"
+  "version": "2.1.0",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.1.0/RemoteTroubleshooter-2.1.0-win64.zip",
+  "changelog": "fix: reuse an existing DCIM subnet and publish version 2.1.0",
+  "sha256": "4986c56394bc5d2a05c8938a8698729fcdd9c0483dacad12925e4671131bd792"
 }
