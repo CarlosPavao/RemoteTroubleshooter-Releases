@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.1.1/RemoteTroubleshooter-2.1.1-win64.zip",
-  "changelog": "feat: add the network generator and the Smartbreeder delivery tools",
-  "sha256": "8a7fc6697073dcadf0dcd1ea4e12a468b0b5f8bf86cf2c83e50ee77329791b29"
+  "version": "3.0.0",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v3.0.0/RemoteTroubleshooter-3.0.0-win64.zip",
+  "changelog": "feat: organize the applications and remove unused leftover code for 3.0",
+  "sha256": "211e5a7588fdc9b09b5b258d2594f7df1127c9eabf2c90edbc9dc1f886eb7288"
 }
