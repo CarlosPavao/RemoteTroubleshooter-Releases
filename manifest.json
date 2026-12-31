@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.1.0/RemoteTroubleshooter-2.1.0-win64.zip",
-  "changelog": "fix: reuse an existing DCIM subnet and publish version 2.1.0",
-  "sha256": "4986c56394bc5d2a05c8938a8698729fcdd9c0483dacad12925e4671131bd792"
+  "version": "2.1.1",
+  "download_url": "https://github.com/CarlosPavao/RemoteTroubleshooter-Releases/releases/download/v2.1.1/RemoteTroubleshooter-2.1.1-win64.zip",
+  "changelog": "feat: add the network generator and the Smartbreeder delivery tools",
+  "sha256": "8a7fc6697073dcadf0dcd1ea4e12a468b0b5f8bf86cf2c83e50ee77329791b29"
 }
